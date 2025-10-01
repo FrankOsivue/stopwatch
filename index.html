@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="stopwatch">
+        <h1>STOPWATCH</h1>
+        <h2 id="display">00:00:00.000</h2>
+
+        <nav class="buttons">
+          <button id="start">Start</button>
+          <button id="stop">Stop</button>
+          <button id="reset">Reset</button>
+        </nav>
+
+        <!-- Theme Switch -->
+        <div class="theme-toggle">
+          <label class="switch">
+            <input type="checkbox" id="themeToggle" />
+            <span class="slider round"></span>
+          </label>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Designed by <strong> <span>Mark Francis</span> @Altschool</strong>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+/* Base Styling */
+body {
+  margin: 0;
+  font-family: monospace;
+  transition: background 0.3s, color 0.3s;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Themes */
+body.light {
+  background: #f4f4f4;
+  color: #222;
+}
+
+body.dark {
+  background: #222;
+  color: #fff;
+}
+
+/* Stopwatch Container */
+main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stopwatch {
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  max-width: 350px;
+  width: 90%;
+}
+
+/* Display */
+#display {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+.buttons button {
+  padding: 10px 15px;
+  margin: 5px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #444;
+  color: #fff;
+  transition: background 0.3s;
+}
+
+.buttons button:hover {
+  background: #666;
+}
+
+/* Theme Toggle Switch */
+.theme-toggle {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #999;
+  transition: 0.4s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #4caf50;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/*footer namee style*/
+footer span {
+  color: blue;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  #display {
+    font-size: 2rem;
+  }
+  .buttons button {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+}
